@@ -1,2 +1,38 @@
-# 30-hrs-of-coding
-I spent 1hr daily to create each of the project in the repository. The challenge is going to be lasting for 30 days that is where the repository name is derived from
+
+# 30 Hours of Coding Challenge
+
+### 30 Days. 1 Hour Daily. Consistent Building.
+
+Welcome to my **30 Hours of Coding Challenge** at TS Academy!
+
+I'm Ifeanyi Chibueze, also known as **Boss Wizzy**, a full-stack web development learner with the Aurora cohort at TS Academy.
+
+The idea behind this challenge is simple: dedicate one focused hour every day to building projects, practising my skills, solving problems, and documenting my progress.
+
+This repository contains the projects I build throughout the 30-day challenge. Each folder represents a day of learning and building.
+
+## My Progress
+
+**7 / 30 Days Completed**
+
+## Daily Projects
+
+| Day | Project |
+|---|---|
+| [Day 1](day-1/) | View project |
+| [Day 2](day-2/) | View project |
+| [Day 3](day-3/) | View project |
+| [Day 4](day-4/) | View project |
+| [Day 5](day-5/) | View project |
+| [Day 6](day-6/) | View project |
+| [Day 7](day-7/) | View project |
+
+More projects will be added as the challenge progresses.
+
+## My Goal
+
+To become a better developer through consistency, practical experience, problem-solving, and continuous learning.
+
+**Learning. Building. Documenting.**
+
+— **Boss Wizzy**

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A quick step by step method on how to apply images, audio, and videos both from your local storage or from the internet">
+    <meta name="author" content="Ifeanyi Chibueze Wisdom (also known as) Boss Wizzy">
+    <title>30 hours of coding challenge</title>
+    <link rel="icon" href="./bw.jpg">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="./favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon_io/android-chrome-192x192.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./favicon_io/android-chrome-512x512.png">
+    <link rel="manifest" href="./favicon_io/favicon-16x16.png">
+    <link rel="manifest" href="./favicon_io/favicon-32x32.png">
+
+    <style>
+        h1{
+            color: rgb(244, 243, 246);
+            text-align: center;
+            background-color: blueviolet;
+            border-radius: 20px;
+            object-fit: scale-down;
+        }
+
+        .image{
+            color: white;
+            background-color: blueviolet;
+            border: 1px solid blueviolet;
+            border-radius: 20px;
+            text-decoration: none;
+        }
+
+        .audio{
+            color: white;
+            background-color: blueviolet;
+            border: 1px solid blueviolet;
+            border-radius: 20px;
+            text-decoration: none;
+        }
+
+        .video{
+            color: white;
+            background-color: blueviolet;
+            border: 1px solid blueviolet;
+            border-radius: 20px;
+            text-decoration: none;
+        }
+
+        .iframe{
+            color: white;
+            background-color: blueviolet;
+            border: 1px solid blueviolet;
+            border-radius: 20px;
+            text-decoration: none;
+        }
+
+        footer{
+            color: white;
+            text-align: center;
+            background-color: blueviolet;
+            border: 1px solid blueviolet;
+            border-radius: 0px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a class="image" href="#image">Images</a>
+            <a class="audio" href="#audio">Audio</a>
+            <a class="video" href="#video">Video</a>
+            <a class="iframe" href="#iframe">Iframe</a>
+        </nav>
+
+    </header>
+
+    <main>
+        <article>
+            <h1>HTML Images Audio and Video</h1>
+    <p>This website describes the steps to add an image an audio or a video in html</p>
+        </article>
+        <section class="images">
+                        <h2 id="image">How to add images in HTML</h2>
+    <ol>
+        <li>Start by creating your html structure</li>
+        <li>add the image tag <code style="color: blueviolet;">img</code></li>
+        <li>Include the <code style="color: blueviolet;">alt</code> attribute to the code for accessibility</li>
+        <li>Add the prefered <code style="color: blueviolet;">width</code> and <code style="color: blueviolet;">height</code> attributes</li>
+        <strong>Note:</strong> the img tag is self closing
+    </ol>
+
+    <a href="https://vm.tiktok.com/ZS95nUchfkc85-XaOGJ/" target="_blank"><figure><img title="Boss Wizzy" src="./images/Boss Wizzy PC.png" width="400" height="300" alt="Boss Wizzy PC"><figcaption>A high tech image with the inscription BOSS WIZZY PC boldly written on it</figcaption></figure></a>
+        </section>
+
+
+    <section class="audios">
+            <h2 id="audio">How to add an audio in HTML</h2>
+    <ol>
+        <li>Add your <code style="color: blueviolet;">audio</code> tag on your html document</li>
+        <li>include the <code style="color: blueviolet;">source</code> tag</li>
+        <li>Add the <code style="color: blueviolet;">controls</code> attribute to the audio file to enable it to play</li>
+        <li>Select your audio file and ensure you add the file extension on it</li>
+    </ol>
+     <audio controls >
+            <source src="./media/studiokolomna-risk-136788.mp3" type="audio/mp3">
+            Your browser does not support the file format
+     </audio>
+    </section>
+
+    <section class="videos">
+        <h2 id="video">How to add video to HTML</h2>
+     <ol>
+        <li>Add your <code style="color: blueviolet;">Video</code> tag</li>
+        <li>Remember to include the controls attribute</li>
+        <li>Ensure the video is accessible</li>
+        <li>add the extension name and you have</li>
+     </ol>
+     <video src="./media/Uni Stuudios unistuudios Instagram reel.mp4" width="400" height="300" alt="A cinematic scene showing Study for exam" controls type="video/mp4">Your browser does not support the file format</video>
+    </section>
+
+    <section class="iframes">
+             <h2 id="iframe">How to add video from another website</h2>
+     <ol>
+        <li>Use the <code style="color: blueviolet;">iframe</code> tag</li>
+        <li>Add the link to the source of the media</li>
+        <li>If from youtube go to share embbed the code and copy embedded code</li>
+        <li>Dont forget to add the size of the media</li>
+    </ol>
+    <iframe width="409" height="500" src="https://www.youtube.com/embed/o8HBLsJu-K0" title="A beautiful website can still fail. Here&#39;s how I checked mine." frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+    </iframe>
+    </section>
+
+    <aside>
+        <p><strong>Note:</strong> If your work do not display, check the extension and ensure ethat is is the right extension that you added also check the spelling of the file name if it is nit resolved, the problem might not be from you or the code it might be from the browser
+        </p>
+    </aside>
+
+    <footer>
+        <p>© 2026 <em>Boss Wizzy</em></p>
+    </footer>
+
+    </main>
+
+</body>
+</html>

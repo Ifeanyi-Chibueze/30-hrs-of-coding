@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+</head>
+<body>
+    <h1>Fill in the following details</h1>
+    <small>Day 6 of 30 hours of coding challenge</small>
+    <br><br><hr><br>
+    <form action="#" method="post">
+        <fieldset id="input">
+            <legend>Student Details</legend>
+            <label for="cohort">Cohort: </label>
+            <input type="text" placeholder="Aurora Cohort" disabled>
+            <br><br>
+            <label for="profile">Profile Picture: </label>
+            <input type="file" placeholder="Select File">
+            <br><br>
+            <label for="name">Name: </label>
+            <input type="text" placeholder="Student's Name" required>
+            <br><br>
+            <label for="phone">Email: </label>
+            <input type="email" placeholder="you@gmail.com required">
+            <br><br>
+            <label for="Phone">Phone: </label>
+            <input type="tel" placeholder="+08012345678" maxlength="11" required>
+            <br><br>
+            <label for="Date">DOB</label>
+            <input type="date" required>
+            <br><br>
+            <label for="Address">Address: </label>
+            <input type="text" placeholder="Enter your address" required>
+            <br><br>
+            <label for="password">Password: </label>
+            <input type="password" minlength="8" placeholder="Enter Your Password" required>
+            <br><br>
+            <label for="confirm password">Confirm Password: </label>
+            <input type="password" minlength="8" placeholder="Confirm Your password" required>
+            <br><br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Select from the required items</legend>
+            <input type="radio" value="male" name="gender" required>
+            <label for="gender">Male</label>
+            <br>
+            <input type="radio" value="female" name="gender" required>
+            <label for="gender">Female</label>
+            <br>
+            <input type="radio" name="gender" value="prefer not say" required>
+            <label for="gender">Prefer not say</label>
+            <br><br>
+            <label for="Courses"> <b>Course Applied</b> </label>
+            <br>
+            <select name="courses" required>
+                <option>Software development</option>
+                <option >Cyber Security</option>
+                <option >Graphics Design</option>
+                <option >Product Design</option>
+                <option >Frontend Development</option>
+                <option >Backend Development</option>
+            </select>
+        </fieldset>
+
+        <br>
+        <label for="comments">Comments</label>
+        <br>
+        <textarea name="comment" rows="6" placeholder="Comment"></textarea>
+        <br>
+        <button type="reset">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+</html>
