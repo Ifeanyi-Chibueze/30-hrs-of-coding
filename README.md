@@ -1,4 +1,3 @@
-
 # 30 Hours of Coding Challenge
 
 ### 30 Days. 1 Hour Daily. Consistent Building.
@@ -13,12 +12,12 @@ This repository contains the projects I build throughout the 30-day challenge. E
 
 ## My Progress
 
-**7 / 30 Days Completed**
+**9 / 30 Days Completed**
 
 ## Daily Projects
 
-| Day | Project |
-|---|---|
+| Day             | Project      |
+| --------------- | ------------ |
 | [Day 1](day-1/) | View project |
 | [Day 2](day-2/) | View project |
 | [Day 3](day-3/) | View project |
@@ -26,6 +25,8 @@ This repository contains the projects I build throughout the 30-day challenge. E
 | [Day 5](day-5/) | View project |
 | [Day 6](day-6/) | View project |
 | [Day 7](day-7/) | View project |
+| [Day 8](day-8)  | Was hosting this to github|
+| [Day 9](day-9/) | View project |
 
 More projects will be added as the challenge progresses.
 
