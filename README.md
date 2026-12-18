@@ -27,6 +27,9 @@ This repository contains the projects I build throughout the 30-day challenge. E
 | [Day 7](day-7/) | View project |
 | [Day 8](day-8)  | Was hosting this to github|
 | [Day 9](day-9/) | View project |
+| [Day 10](day-10/) | View project |
+| [Day 11](day-11/) | View project |
+| [Day 12](day-12/) | View project |
 
 More projects will be added as the challenge progresses.
 

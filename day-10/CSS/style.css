@@ -1,0 +1,38 @@
+body{
+    border-radius: 10px;
+    background-color: #071629;
+}
+
+header{
+    background-color: #071629;
+    border: 1px solid #086bed93;
+    border-radius: 10px;
+}
+
+.link1{
+    text-align: left center;
+    margin: 0px 860px 0px 0px;
+}
+.link2{
+    text-align: left;
+}
+
+.link3{
+    text-align: left;
+}
+
+#head{
+    background: linear-gradient(to right, rgb(2, 2, 244), rgba(62, 62, 213, 0.727) );
+    border-radius: 10px;
+    text-wrap-style: inherit;
+}
+
+.Learning{
+    color: white;
+    background: linear-gradient(to right, #056690, #38BDF8);
+    border-radius: 20px;
+    height: 20px;
+    width: 230px;
+    text-align: center;
+    
+}
