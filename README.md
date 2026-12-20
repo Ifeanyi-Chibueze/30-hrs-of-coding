@@ -12,7 +12,7 @@ This repository contains the projects I build throughout the 30-day challenge. E
 
 ## My Progress
 
-**9 / 30 Days Completed**
+**13 / 30 Days Completed**
 
 ## Daily Projects
 
@@ -30,8 +30,9 @@ This repository contains the projects I build throughout the 30-day challenge. E
 | [Day 10](day-10/) | View project |
 | [Day 11](day-11/) | View project |
 | [Day 12](day-12/) | View project |
+| [Day 13](day-13/) | View project |
 
-More projects will be added as the challenge progresses.
+More projects will be added as the challenge progresses.And incomplete ones will be completed.
 
 ## My Goal
 

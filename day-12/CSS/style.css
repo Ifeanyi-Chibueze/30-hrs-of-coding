@@ -7,18 +7,32 @@ header{
     background-color: #071629;
     border: 1px solid #086bed93;
     border-radius: 10px;
+    height: 30px;
 }
 
-.link1{
-    text-align: left center;
-    margin: 0px 860px 0px 0px;
-}
-.link2{
-    text-align: left;
+.contact a{
+    border: 10px solid #071629;
+    border-radius: 3200px;
+    opacity: 0.5;
+    height: 80px;
+    width: 80px;
 }
 
-.link3{
-    text-align: left;
+header nav {
+    position: relative;
+} 
+
+.contact {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-20%);
+}
+
+#nav {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
 }
 
 #head{
@@ -32,7 +46,7 @@ header{
     background: linear-gradient(to right, #056690, #38BDF8);
     border-radius: 20px;
     height: 20px;
-    width: 230px;
+    width: 300px;
     text-align: center;
     
 }
