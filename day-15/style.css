@@ -1,0 +1,62 @@
+body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    position: relative;
+}
+
+.navbar{
+    background-color: rgb(7, 82, 82);
+    position: sticky;
+    top: 0px;
+    bottom: 100px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+nav{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 40px;
+    position: sticky;
+}
+
+h1{
+    color: blue;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+    display: flex; 
+    justify-content: space-evenly;
+}
+
+.navbar-ul ul{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+    list-style: none;
+}
+
+.services{
+    background-color: rgb(240, 255, 252);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: space-evenly;
+    position: static;
+}
+.graphics, .website, .tutoring{
+    flex-wrap: wrap;
+    border-radius: 10px;
+    background-color: aquamarine;
+    width: 1000px;
+    height: 1000px;
+} 
