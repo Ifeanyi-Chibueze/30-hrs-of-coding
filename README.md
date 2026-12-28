@@ -35,6 +35,7 @@ This repository contains the projects I build throughout the 30-day challenge. E
 | [Day 15](day-15/) | View project |
 | [Day 16](day-16/) | View project |
 | [Day 17](day-17/) | View project |
+| [Day 18](day-18/) | View project |
 
 More projects will be added as the challenge progresses.And incomplete ones will be completed.
 
